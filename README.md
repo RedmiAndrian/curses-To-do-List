@@ -28,11 +28,11 @@ working directory library (pathlib) and also ncurses.
 
 ## Contribution
 
-I don't know how Github work, but code is free to inspect. You can
-just download and do your own adjustments however you like. Maybe
+I don't know how Github works, but the code is free to inspect. You 
+can just download and do your own adjustments however you like. Maybe
 you can contribute here, I'm not sure. If you can email me, why not
 
 ## Last words
 
-Enjoy. I did this to just rekindle my love for Linux, programming
+Enjoy. I did this to just rekindle my love for Linux, programming and
 computers.
